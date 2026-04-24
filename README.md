@@ -1,12 +1,17 @@
 # AI Evaluation Dashboard
 
-Frontend system for visualizing LLM evaluation results.
+Frontend interface for interacting with RLHF evaluation systems.
+
+## Architecture
+- Component-based UI (React)
+- Service layer for API calls
+- Modular frontend structure
 
 ## Features
-- Sends prompts to backend API
-- Displays evaluation scores
-- Simple UI for testing RLHF systems
+- Trigger LLM evaluation
+- Display structured results
+- Clean separation of UI and logic
 
-## Tech
+## Tech Stack
 - React
 - JavaScript
